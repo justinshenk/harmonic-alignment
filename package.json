@@ -4,6 +4,7 @@
   "private": true,
   "description": "Static site for the Harmonic Alignment project, plus serverless practice-chat function.",
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "ai": "^6.0.0",
     "zod": "^3.23.8"
   }
